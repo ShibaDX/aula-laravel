@@ -1,5 +1,22 @@
 #!/usr/bin/env php
+
 <?php
+
+/*
+
+COMANDOS IMPORTANTES
+
+composer install -> instala as dependencias
+composer update -> atualiza as dependencias
+cp .env.example .env -> cria o arquivo .env
+php artisan key:generate -> cria a key
+
+php artisan serve -> inicia o server
+
+php artisan migrate -> cria/atualiza as migrations no BD
+php artisan make:model Client -m -> cria uma model e já faz a migration dela (primeira letra maiuscula)
+
+*/
 
 define('LARAVEL_START', microtime(true));
 

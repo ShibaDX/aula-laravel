@@ -1,5 +1,7 @@
 <?php
 
+use App\Models\Client;
+use App\Models\Produto;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -15,4 +17,14 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return view('welcome');
+});
+
+Route::get('/cliente', function () {
+    //Buscar no banco o cliente do $id
+    return Client::get();
+});
+
+Route::get('/produto', function () {
+    //Buscar no banco o cliente do $id
+    return Produto::get();
 });
